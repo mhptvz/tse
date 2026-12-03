@@ -1,12 +1,12 @@
 {
   "Mahdi": {
     "Mofid": {
-      "cash": -905789380,
-      "loan": 200000000
+      "cash": -1105775979,
+      "loan": 0
     },
     "Agah": {
-      "cash": 36186,
-      "loan": 0
+      "cash": 27164,
+      "loan": 1300000000
     },
     "Bidar": {
       "cash": 0,
@@ -23,7 +23,7 @@
   },
   "Bahar": {
     "Mofid": {
-      "cash": 39043440,
+      "cash": 4018,
       "loan": 0
     },
     "Agah": {
@@ -31,7 +31,7 @@
       "loan": 0
     },
     "Bidar": {
-      "cash": -39392504,
+      "cash": 1530949,
       "loan": 0
     },
     "Aseman": {
